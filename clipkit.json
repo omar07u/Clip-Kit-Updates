@@ -1,11 +1,11 @@
 {
   "product": "clipkit",
-  "version": "1.2",
-  "releasedAt": "2026-12-15T12:44:03.665Z",
-  "sizeKB": 2491.7,
-  "sha256": "3a608eecca355a3523b878797364f1a3b120924b7bb51b15e71272d781c11533",
+  "version": "1.3",
+  "releasedAt": "2026-12-15T12:57:44.166Z",
+  "sizeKB": 2492.1,
+  "sha256": "0020203b857a73a2e847fda04e757e915f54263d8adad27d7b7c05a28a5d2b89",
   "requiresRestartHost": true,
-  "kitoMessage": "New Clip Kit v1.2 just dropped! 🎉 Fresh features added & smooth fixes ready — open Settings ⚙️ to update in one click.",
+  "kitoMessage": "New Clip Kit v1.3 just dropped! 🎉 Fresh features added & smooth fixes ready — open Settings ⚙️ to update in one click.",
   "changelog": [
     "Performance improvements and bug fixes."
   ],
