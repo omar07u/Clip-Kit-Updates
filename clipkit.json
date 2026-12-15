@@ -1,0 +1,13 @@
+{
+  "product": "clipkit",
+  "version": "1.0",
+  "releasedAt": "2026-12-15T00:37:00.047Z",
+  "sizeKB": 1759,
+  "sha256": "2791095bccf196fab5704093e05eac0172cfa12c06e46ef534a3575cbd348232",
+  "requiresRestartHost": false,
+  "kitoMessage": "New Clip Kit v1.0 just dropped! 🎉 Fresh features added & smooth fixes ready — open Settings ⚙️ to update in one click.",
+  "changelog": [
+    "Performance improvements and bug fixes."
+  ],
+  "patchUrl": "https://raw.githubusercontent.com/omar07u/Clip-Kit-Updates/main/clipkit-patch.zip"
+}
