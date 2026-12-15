@@ -1,0 +1,14 @@
+{
+  "product": "clipkit",
+  "version": "1.0.1",
+  "releasedAt": "2026-12-15",
+  "sizeKB": 1,
+  "sha256": "49310b410fd75870d70b3a85b0a17de697e35bfda6ad30a410e35f0e1b7a125a",
+  "requiresRestartHost": false,
+  "kitoMessage": "Clip Kit v1.0.1 live test update is ready! Open Settings ⚙️ to update in one click.",
+  "changelog": [
+    "Live auto-updater verification test (v1.0.0 -> v1.0.1).",
+    "Firewall-safe curl.exe + SHA-256 verification confirmed."
+  ],
+  "patchUrl": "https://raw.githubusercontent.com/omar07u/Clip-Kit-Updates/main/clipkit-patch.zip"
+}
