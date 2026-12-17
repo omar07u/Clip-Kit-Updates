@@ -1,18 +1,20 @@
 {
   "product": "clipkit",
-  "version": "1.3.4",
+  "version": "1.3.5",
   "channel": "stable",
-  "releaseDate": "2026-12-16",
+  "releaseDate": "2026-12-17",
   "url": "https://raw.githubusercontent.com/omar07u/Clip-Kit-Updates/main/clipkit-patch.zip",
-  "sha256": "641ec778bd4a4dd67ae79f480157104d2708b515a55e3ee68d47b0b231fd14ed",
-  "size": 77250,
+  "sha256": "d91d6a0296085681f394d64c4269cf2fb18e6234964850f29932119ea6b2dcba",
+  "size": 107236,
   "notes": [
-    "Fixed .ck-rail-shell flex layout so Captions > Design > Customize scrolls smoothly all the way to the bottom.",
+    "Restored compact 32px SFX Studio Toolbar with 3-column Glass Category Dropdown Popover and buttery-smooth 60fps open/close animation.",
+    "Fixed .ck-rail-shell flex layout so Captions > Design > Customize scrolls smoothly to the bottom.",
     "Restored Kito's glowing green online status dot (bottom-right) in Ask Kito.",
     "Fixed Title Studio preview aspect ratio, Arabic+English BiDi ordering, Accent Swatches, Font Size slider & Studio SVG icons."
   ],
   "notesAr": [
-    "إصلاح نهائي لمشكلة السكرول في Captions ← Design ← Customize (تحويل .ck-rail-shell لـ flex column حقيقي).",
+    "إرجاع واجهة SFX المضغوطة (شريط 32px + قائمة التصنيفات المنسدلة 3 أعمدة) مع أنيميشن فتح وقفل سلس 60fps.",
+    "إصلاح نهائي لمشكلة السكرول في Captions ← Design ← Customize.",
     "استرجاع النقطة الخضراء المضيئة أسفل يمين كيتو في Ask Kito.",
     "إصلاح معاينة وترتيب العربي/الإنجليزي وأيقونات Title Studio."
   ]
