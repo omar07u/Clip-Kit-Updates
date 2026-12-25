@@ -1,21 +1,17 @@
 {
-  "product": "clipkit",
-  "version": "1.3.5",
-  "channel": "stable",
-  "releaseDate": "2026-12-17",
-  "url": "https://raw.githubusercontent.com/omar07u/Clip-Kit-Updates/main/clipkit-patch.zip",
-  "sha256": "d91d6a0296085681f394d64c4269cf2fb18e6234964850f29932119ea6b2dcba",
-  "size": 107236,
-  "notes": [
-    "Restored compact 32px SFX Studio Toolbar with 3-column Glass Category Dropdown Popover and buttery-smooth 60fps open/close animation.",
-    "Fixed .ck-rail-shell flex layout so Captions > Design > Customize scrolls smoothly to the bottom.",
-    "Restored Kito's glowing green online status dot (bottom-right) in Ask Kito.",
-    "Fixed Title Studio preview aspect ratio, Arabic+English BiDi ordering, Accent Swatches, Font Size slider & Studio SVG icons."
-  ],
-  "notesAr": [
-    "إرجاع واجهة SFX المضغوطة (شريط 32px + قائمة التصنيفات المنسدلة 3 أعمدة) مع أنيميشن فتح وقفل سلس 60fps.",
-    "إصلاح نهائي لمشكلة السكرول في Captions ← Design ← Customize.",
-    "استرجاع النقطة الخضراء المضيئة أسفل يمين كيتو في Ask Kito.",
-    "إصلاح معاينة وترتيب العربي/الإنجليزي وأيقونات Title Studio."
-  ]
+    "product":  "clipkit",
+    "version":  "1.3.7",
+    "build":  244,
+    "platform":  "win",
+    "channel":  "stable",
+    "releaseDate":  "2026-12-25",
+    "patchUrl":  "https://github.com/omar07u/Clip-Kit-Updates/releases/download/v1.3.7/clipkit-win-patch.zip",
+    "sha256":  "f40658f46bb4b97ed5473445a505b0fc29db1eae1eed5dfc27686cab45869059",
+    "sizeBytes":  197062771,
+    "notes":  [
+                  "1,413 Copyrighted Studio SFX (Omar Abobakr / Edit Kit) across 17 categories with automatic old-SFX cleanup",
+                  "Master VisionOS Dark-Blue Glass UI/UX Overhaul (Frame Kit b243 parity): 3-Tier zero-glow buttons \u0026 tabs, 0.0px zero-jump nav, 60fps liquid glider, Wide-Mode",
+                  "One-Time Kito Optimization Warmup \u0026 Universal Long-Task Progress Overlay",
+                  "Added Egyptian Pro (570 MB) \u0026 Arabic Dialects Pro (574 MB) offline Whisper speech models"
+              ]
 }

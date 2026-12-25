@@ -1,0 +1,17 @@
+{
+    "product":  "clipkit",
+    "version":  "1.3.7",
+    "build":  244,
+    "platform":  "mac",
+    "channel":  "stable",
+    "releaseDate":  "2026-12-25",
+    "patchUrl":  "https://github.com/omar07u/Clip-Kit-Updates/releases/download/v1.3.7/clipkit-mac-patch.zip",
+    "sha256":  "02132421ea8ff8b6fa524d4d9d07860237379002cd8a961b257efbdd2a410c7a",
+    "sizeBytes":  197062770,
+    "notes":  [
+                  "1,413 Copyrighted Studio SFX (Omar Abobakr / Edit Kit) across 17 categories with automatic old-SFX cleanup",
+                  "Master VisionOS Dark-Blue Glass UI/UX Overhaul (Frame Kit b243 parity): 3-Tier zero-glow buttons \u0026 tabs, 0.0px zero-jump nav, 60fps liquid glider, Wide-Mode",
+                  "One-Time Kito Optimization Warmup \u0026 Universal Long-Task Progress Overlay",
+                  "Added Egyptian Pro (570 MB) \u0026 Arabic Dialects Pro (574 MB) offline Whisper speech models"
+              ]
+}
